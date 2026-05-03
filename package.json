@@ -19,7 +19,7 @@
     "eslint-config-gl-node": "http://nexus.17usoft.com/repository/npm-tcgl/eslint-config-gl-node/-/eslint-config-gl-node-0.0.7.tgz"
   },
   "dependencies": {
-    "uuid": "3.3.3"
+    "uuid": "14.0.0"
   },
   "email": "minl_dn@163.com"
 }
